@@ -2,8 +2,8 @@
 
 ## OSX (Yosemite)
 
-   git clone https://github.com/masterthought/dtanks.git
-   cd dtanks
+    git clone https://github.com/masterthought/dtanks.git
+    cd dtanks
 
 Then point the path in the dub.json to the correct DSFML:
 
