@@ -108,4 +108,8 @@ And then make it:
     cmake .
     make
 	
-Then copy the contents of the lib directory that was generated into dtanks/DSFML/Linux64 and then continue as usual
+Then copy the contents of the lib directory that was generated into dtanks/DSFML/Linux64 and then continue as usual:
+
+    rm -rf /home/parallels/dtanks/DSFML/Linux64    
+    cp -a /home/parallels/DSFML-C/lib /home/parallels/dtanks/DSFML/Linux64 
+
