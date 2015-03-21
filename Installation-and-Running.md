@@ -6,11 +6,15 @@ I tested these instructions with Ubuntu Linux 14.04 Desktop
 
     git clone https://github.com/masterthought/dtanks.git
     cd dtanks
-    dub
 
 Then point the path in the dub.json to the correct DSFML:
 
   "lflags" : ["-L/home/parallels/dtanks/DSFML/Linux64"],
+
+Then run dub:
+
+    dub
+
 
 On a fresh install of ubuntu I got this:
 
