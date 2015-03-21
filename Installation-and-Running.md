@@ -1,5 +1,22 @@
 # Installation & Running Instructions
 
+## OSX (Yosemite)
+
+  git clone https://github.com/masterthought/dtanks.git
+  cd dtanks
+
+Then point the path in the dub.json to the correct DSFML:
+
+    "lflags" : ["-L/Users/kings/development/projects/dtanks/DSFML/OSX/lib"],
+
+Then run dub:
+
+    dub
+
+If there are missing dependencies you may have to install them via brew install e.g 
+
+    brew install glew freetype libsndfile 
+
 ## Linux (Ubuntu)
 
 I tested these instructions with Ubuntu Linux 14.04 Desktop
