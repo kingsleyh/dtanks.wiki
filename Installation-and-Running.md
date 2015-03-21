@@ -36,3 +36,31 @@ Next I ran dub again and found it could not find the shared libraries. The share
     sudo cp -a DSFML/Linux64/ /usr/local/games/DSFML
 
 Now when I run dub the tanks game pops up (although running on a VM is super slow but it works)
+
+## Windows (Windows 8.1)
+
+I've tested this with Windows 8.1 running on Parallels on OSX
+
+first go and install git for windows (ideally the one with gitbash)
+Then using gitbash:
+
+    git clone https://github.com/masterthought/dtanks.git
+    cd dtanks
+
+Then point the path in the dub.json to the correct DSFML:
+
+  "lflags" : ["+C:\\Users\\kings\\dtanks\\DSFML\\Win32\\lib\\dmd\\"],
+
+Then open a CMD window and navigate to the dtanks folder (it won't work in gitbash):
+
+    dub
+
+I got a message saying that the dsfml-graphics-2.dll could not be found so to fix that you just need to put the  correct DLL's on the path. So I copied all the dll's from dtanks/DSFML/Win32/bin to the root of the dtanks folder
+
+and then running:
+
+    dub
+
+The game pops up (again incredibly slow as running on a VM for me)
+
+    	
