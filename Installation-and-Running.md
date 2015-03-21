@@ -86,8 +86,25 @@ The game pops up (again incredibly slow as running on a VM for me)
 
 ## TroubleShooting
 
-If the precompiled binaries shipped with DSFML don't work on your setup you can build your own from source by following these guides:
+If the precompiled binaries shipped with DSFML don't work on your setup you can build your own from source.
 
-* [Linux](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(Linux))
-* [Windows](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(Windows))
-* [OSX](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(OSX))   	
+### Building from Source (Ubuntu)
+
+First make sure you have cmake:
+
+    sudo apt-get install cmake
+
+Next grab the DSFML-C library:
+
+    git clone https://github.com/Jebbs/DSFML-C.git
+    cd DSFML-C
+
+And then make sure you have all the required dependencies - when I tried to build I was missing some:
+
+    sudo apt-get install libopenal-dev  
+
+And then make it:
+
+    cmake .
+    make
+	
