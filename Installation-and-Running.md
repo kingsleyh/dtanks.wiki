@@ -47,7 +47,7 @@ Then using gitbash:
     git clone https://github.com/masterthought/dtanks.git
     cd dtanks
 
-Then point the path in the dub.json to the correct DSFML:
+Then point the path in the dub.json to the correct DSFML: (note the path should be pointing at the Win32/lib/dmd directory for the lflags and on windows the string starts with a + as opposed to linux which starts with -L)
 
   "lflags" : ["+C:\\Users\\kings\\dtanks\\DSFML\\Win32\\lib\\dmd\\"],
 
@@ -55,7 +55,7 @@ Then open a CMD window and navigate to the dtanks folder (it won't work in gitba
 
     dub
 
-I got a message saying that the dsfml-graphics-2.dll could not be found so to fix that you just need to put the  correct DLL's on the path. So I copied all the dll's from dtanks/DSFML/Win32/bin to the root of the dtanks folder
+I got a message saying that the dsfml-graphics-2.dll could not be found so to fix that you just need to put the  correct DLL's on the path. So I copied all the dll's from dtanks/DSFML/Win32/bin to the root of the dtanks folder. (Note: The Dll's are in dtanks/DSFML/Win32/bin)
 
 and then running:
 
