@@ -63,4 +63,10 @@ and then running:
 
 The game pops up (again incredibly slow as running on a VM for me)
 
-    	
+ ## TroubleShooting
+
+If the precompiled binaries shipped with DSFML don't work on your setup you can build your own from source by following these guides:
+
+* [Linux](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(Linux))
+* [Windows](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(Windows))
+* [OSX](https://github.com/Jebbs/DSFML/wiki/Building-DSFML-Libraries-From-Source(OSX))   	
