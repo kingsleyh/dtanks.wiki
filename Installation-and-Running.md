@@ -9,6 +9,10 @@ Then point the path in the dub.json to the correct DSFML:
 
     "lflags" : ["-L/Users/kings/development/projects/dtanks/DSFML/OSX/lib"],
 
+Then install the OSX libs onto the Frameworks path by running:
+
+   dtanks/DSFML/OSX/install.sh
+
 Then run dub:
 
     dub
