@@ -86,7 +86,10 @@ Any tanks you put in the src/mytanks folder will appear in the game. So close th
     dub --build=release
     
 Play around and try to defeat the seek and destroy tank. After you get the hang of it continue on below. 
+
 ## Making a Tank
+
+![Tank](https://raw.githubusercontent.com/masterthought/dtanks/master/.README/DTanks.png)
 
 The **Keyboard** tank is fun but let's make a tank that can drive itself.
 
